@@ -51,7 +51,7 @@ jobs:
         run: pnpm install --frozen-lockfile=false
 
       - name: Run Shared Package Unit Tests
-        run: node packages/shared/test/shared.test.mjs
+        run: pnpm --filter @ai-health/shared test
 
       - name: Build Web Application (Vite)
         run: pnpm --filter @ai-health/web build
